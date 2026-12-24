@@ -6,8 +6,8 @@ require "language/node"
 class Agentlinkops < Formula
   desc "Backlink ledger and agent skill pack for AgentLinkOps (MCP, CLI, HTTP)"
   homepage "https://agentlinkops.com/"
-  url "https://registry.npmjs.org/agentlinkops/-/agentlinkops-0.6.27.tgz"
-  sha256 "1bb91847f4a05702b5ede4bd508742a3ee331c1f2a8b447cfdbb000ce7a452dc"
+  url "https://registry.npmjs.org/agentlinkops/-/agentlinkops-0.6.28.tgz"
+  sha256 "6706bf5833d3d0255284593902c9fc486e4c895178f768bb045235d2c986ae79"
   license "Apache-2.0"
 
   depends_on "node"
